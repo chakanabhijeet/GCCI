@@ -24,6 +24,5 @@ export const navigation = [
   { label: "Training Program", href: "/training" },
   { label: "Demo 1", href: "/demo-1" },
   { label: "Demo 2", href: "/demo-2" },
-  { label: "Demo 3", href: "/demo-3" },
   { label: "Contact Us", href: "/contact", cta: true },
 ];

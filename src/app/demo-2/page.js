@@ -183,7 +183,7 @@ export default function Demo2Page() {
               />
             </div>
             <span className="text-lg font-bold tracking-wider uppercase text-white">
-              Demo 2
+              Demo TMX Lean Solutions 
             </span>
           </a>
 

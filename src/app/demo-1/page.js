@@ -136,7 +136,7 @@ export default function Demo1Page() {
                 scrolled ? "text-slate-900" : "text-white"
               }`}
             >
-              Demo 1
+              Demo - Kaizen Institute
             </span>
           </a>
 
