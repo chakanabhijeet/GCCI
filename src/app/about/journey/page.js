@@ -16,6 +16,7 @@ export default function JourneyPage() {
         title={journeyIntro.title}
         crumbs={["About Us", "Our Journey"]}
         description={journeyIntro.description}
+        pattern="rings"
       />
       <JourneyTimeline />
       <AboutCta />

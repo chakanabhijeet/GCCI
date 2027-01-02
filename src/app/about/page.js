@@ -14,9 +14,11 @@ export default function AboutPage() {
   return (
     <>
       <PageHeader
+        eyebrow="Who We Are"
         title="Company History"
         crumbs={["About Us", "Company History"]}
         description="From a 2017 start to GCCI International LLP, built on global expertise and trusted partnerships."
+        pattern="dots"
       />
       <CompanyStory />
       <MissionVision />

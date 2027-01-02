@@ -11,9 +11,11 @@ export default function DirectorsPage() {
   return (
     <>
       <PageHeader
+        eyebrow="Leadership"
         title="Our Director"
         crumbs={["About Us", "Our Director"]}
         description="The leaders behind GCCI’s mission of enabling sustainable performance improvement and global competitiveness."
+        pattern="geometric"
       />
       <DirectorsSection />
       <AboutCta />

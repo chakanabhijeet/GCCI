@@ -22,7 +22,5 @@ export const navigation = [
   { label: "News", href: "/news" },
   { label: "Gallery", href: "/gallery" },
   { label: "Training Program", href: "/training" },
-  { label: "Demo 1", href: "/demo-1" },
-  { label: "Demo 2", href: "/demo-2" },
   { label: "Contact Us", href: "/contact", cta: true },
 ];

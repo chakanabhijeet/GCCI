@@ -9,7 +9,7 @@ export default function AwardsBanner() {
   return (
     <section className="relative isolate flex min-h-[26rem] items-center overflow-hidden bg-slate-950 text-white lg:min-h-[36rem]">
       <Image src={awardsIntro.banner} alt="A GCCI certificate being presented" fill priority sizes="100vw" className={`${fx.zoom} -z-20 object-cover object-[72%_center]`} />
-      <div aria-hidden className="absolute inset-0 -z-10 bg-gradient-to-r from-blue-950/95 via-blue-950/60 to-transparent" />
+      <div aria-hidden className="absolute inset-0 -z-10 bg-gradient-to-r from-[#050914]/95 via-[#050914]/65 to-transparent" />
       <div aria-hidden className={fx.sweep} />
       <div aria-hidden className="pointer-events-none absolute inset-0">
         {sparks.map((left, i) => (

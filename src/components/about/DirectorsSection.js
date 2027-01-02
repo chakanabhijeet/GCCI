@@ -11,8 +11,8 @@ export default function DirectorsSection() {
     <section className="relative overflow-hidden">
       {/* Background effects */}
       <div aria-hidden className="pointer-events-none absolute inset-0">
-        <div className="blob absolute -left-24 top-20 size-80 rounded-full bg-blue-500/15 blur-3xl" />
-        <div className="blob absolute -right-24 bottom-24 size-96 rounded-full bg-cyan-400/15 blur-3xl" style={{ animationDelay: "-5s" }} />
+        <div className="blob absolute -left-24 top-20 size-80 rounded-full bg-[#5B14F4]/15 blur-3xl" />
+        <div className="blob absolute -right-24 bottom-24 size-96 rounded-full bg-sky-400/15 blur-3xl" style={{ animationDelay: "-5s" }} />
         <div className="dot-grid absolute inset-0" />
       </div>
 
@@ -27,7 +27,7 @@ export default function DirectorsSection() {
                 {/* Photo */}
                 <Reveal className={`lg:col-span-2 ${flip ? "lg:order-2 slide-r" : "slide-l"}`}>
                   <TiltCard className="relative mx-auto max-w-sm">
-                    <div aria-hidden className={`absolute inset-0 rounded-3xl bg-blue-600/20 ${flip ? "-translate-x-4" : "translate-x-4"} translate-y-4`} />
+                    <div aria-hidden className={`absolute inset-0 rounded-3xl bg-[#5B14F4]/20 ${flip ? "-translate-x-4" : "translate-x-4"} translate-y-4`} />
 
                     {/* animated gradient border */}
                     <div className="gradient-frame relative rounded-3xl p-1 shadow-2xl">
@@ -41,7 +41,7 @@ export default function DirectorsSection() {
                     </div>
 
                     {/* floating role chip */}
-                    <span className={`float-y absolute top-8 hidden rounded-full bg-white px-4 py-1.5 text-xs font-semibold text-blue-700 shadow-xl sm:block ${flip ? "-right-5" : "-left-5"}`}>
+                    <span className={`float-y absolute top-8 hidden rounded-full bg-white px-4 py-1.5 text-xs font-semibold text-[#5B14F4] shadow-xl sm:block ${flip ? "-right-5" : "-left-5"}`}>
                       {d.role}
                     </span>
                   </TiltCard>
@@ -49,28 +49,28 @@ export default function DirectorsSection() {
 
                 {/* Text */}
                 <Reveal delay={0.1} className={`relative lg:col-span-3 ${flip ? "slide-l" : "slide-r"}`}>
-                  <span aria-hidden className="pointer-events-none absolute -top-14 right-0 select-none text-[9rem] font-black leading-none text-blue-600/10 dark:text-white/5">
+                  <span aria-hidden className="pointer-events-none absolute -top-14 right-0 select-none text-[9rem] font-black leading-none text-[#5B14F4]/10">
                     {String(i + 1).padStart(2, "0")}
                   </span>
 
-                  <Badge className="relative bg-blue-600 text-white hover:bg-blue-600">{d.role}</Badge>
+                  <Badge className="relative bg-[#5B14F4] text-white hover:bg-[#5B14F4]">{d.role}</Badge>
                   <h3 className="text-shimmer relative mt-4 text-4xl font-extrabold tracking-tight sm:text-5xl">{d.name}</h3>
-                  <span aria-hidden className="grow-line mt-4 block h-1 rounded-full bg-gradient-to-r from-blue-600 to-cyan-500" />
+                  <span aria-hidden className="grow-line mt-4 block h-1 rounded-full bg-gradient-to-r from-[#5B14F4] to-sky-400" />
 
-                  <Quote aria-hidden className="relative mt-6 size-9 text-blue-600/30" />
+                  <Quote aria-hidden className="relative mt-6 size-9 text-[#5B14F4]/30" />
                   <p className="relative mt-2 text-lg leading-relaxed text-muted-foreground">{d.bio}</p>
 
                   <div className="relative mt-6 flex flex-wrap gap-2">
                     {d.focus.map((f, j) => (
-                      <Badge key={f} variant="secondary" style={{ "--i": j }} className="chip-pop cursor-default px-3 py-1 text-sm hover:bg-blue-600 hover:text-white">
+                      <Badge key={f} variant="secondary" style={{ "--i": j }} className="chip-pop cursor-default px-3 py-1 text-sm hover:bg-[#5B14F4] hover:text-white">
                         {f}
                       </Badge>
                     ))}
                   </div>
 
-                  <div className="relative mt-8 border-l-4 border-blue-600 pl-4">
+                  <div className="relative mt-8 border-l-4 border-[#5B14F4] pl-4">
                     <p className="text-sm text-muted-foreground">Best Regards,</p>
-                    <p className="font-serif text-2xl italic text-blue-600 dark:text-blue-400">{d.name}</p>
+                    <p className="font-serif text-2xl italic text-[#5B14F4]">{d.name}</p>
                   </div>
                 </Reveal>
               </div>

@@ -65,7 +65,7 @@
 //                         </span>
 //                       </div>
 //                       <div className="p-5 sm:p-6">
-//                         <h3 className="text-xl font-bold leading-snug transition-colors group-hover:text-blue-600 dark:group-hover:text-blue-400">
+//                         <h3 className="text-xl font-bold leading-snug transition-colors group-hover:text-[#5B14F4]">
 //                           {e.title}
 //                         </h3>
 //                         <p className="mt-2 leading-relaxed text-muted-foreground">{e.text}</p>
@@ -107,8 +107,8 @@ export default function JourneyTimeline() {
     <section className="relative overflow-hidden">
       {/* Background effects */}
       <div aria-hidden className="pointer-events-none absolute inset-0">
-        <div className="blob absolute -left-24 top-40 size-80 rounded-full bg-blue-500/15 blur-3xl" />
-        <div className="blob absolute -right-24 top-[55%] size-96 rounded-full bg-cyan-400/15 blur-3xl" style={{ animationDelay: "-5s" }} />
+        <div className="blob absolute -left-24 top-40 size-80 rounded-full bg-[#5B14F4]/15 blur-3xl" />
+        <div className="blob absolute -right-24 top-[55%] size-96 rounded-full bg-sky-400/15 blur-3xl" style={{ animationDelay: "-5s" }} />
         <div className="dot-grid absolute inset-0" />
       </div>
 
@@ -134,7 +134,7 @@ export default function JourneyTimeline() {
                 <li key={e.year} className="timeline-item relative grid gap-4 md:grid-cols-2 md:gap-20">
                   {/* Simple ring marker on the line */}
                   <span className="absolute left-4 top-8 z-10 -translate-x-1/2 md:left-1/2">
-                    <span className="block size-7 rounded-full border-[5px] border-background bg-gradient-to-br from-blue-600 to-cyan-500 shadow-[0_0_0_2px_rgba(37,99,235,0.5),0_6px_14px_-2px_rgba(37,99,235,0.45)]" />
+                    <span className="block size-7 rounded-full border-[5px] border-background bg-gradient-to-br from-[#5B14F4] to-sky-400 shadow-[0_0_0_2px_rgba(91,20,244,0.45),0_6px_14px_-2px_rgba(91,20,244,0.4)]" />
                   </span>
 
                   {/* Card */}
@@ -151,7 +151,7 @@ export default function JourneyTimeline() {
                         <div className="absolute inset-0 bg-gradient-to-t from-slate-950/40 via-transparent to-transparent" />
                       </div>
                       <div className="p-5 sm:p-6">
-                        <h3 className="text-xl font-bold leading-snug transition-colors group-hover:text-blue-600 dark:group-hover:text-blue-400">
+                        <h3 className="text-xl font-bold leading-snug transition-colors group-hover:text-[#5B14F4]">
                           {e.title}
                         </h3>
                         <p className="mt-2 leading-relaxed text-muted-foreground">{e.text}</p>
@@ -167,7 +167,7 @@ export default function JourneyTimeline() {
                       !left && "justify-end md:order-1"
                     )}
                   >
-                    <span className="year-big text-[9rem] font-black leading-none">{e.year}</span>
+                    <span className="year-big text-[9rem] font-black leading-none bg-gradient-to-br from-[#4712E3] to-sky-400 bg-clip-text text-transparent">{e.year}</span>
                   </div>
                 </li>
               );

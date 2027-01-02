@@ -8,7 +8,7 @@ import { awards, awardsIntro } from "@/data/awards";
 import fx from "./awards.module.css";
 
 const start = Math.max(0, awards.findIndex((a) => a.featured));
-const arrow = "flex size-11 shrink-0 items-center justify-center rounded-full bg-blue-900 text-white shadow-lg transition hover:scale-110 hover:bg-blue-700";
+const arrow = "flex size-11 shrink-0 items-center justify-center rounded-full bg-[#5B14F4] text-white shadow-lg transition hover:scale-110 hover:bg-[#4b0fd4]";
 
 export default function AwardsGallery() {
   const [active, setActive] = useState(start);
@@ -52,7 +52,7 @@ export default function AwardsGallery() {
   return (
     <section className="relative overflow-hidden">
       <div aria-hidden className={`${fx.glow} -left-32 top-20 bg-amber-400`} />
-      <div aria-hidden className={`${fx.glow} -right-32 bottom-10 bg-blue-500`} />
+      <div aria-hidden className={`${fx.glow} -right-32 bottom-10 bg-[#5B14F4]`} />
 
       <div className="relative mx-auto max-w-6xl px-4 py-20 sm:px-6">
         <SectionHeading eyebrow="Recognition" title={awardsIntro.heading} description={awardsIntro.text} />
@@ -67,7 +67,7 @@ export default function AwardsGallery() {
             {/* Line runs from the first dot to the last */}
             <div aria-hidden className="absolute top-[21px] h-1 rounded-full bg-slate-200 dark:bg-slate-700"
               style={{ left: `${50 / awards.length}%`, right: `${50 / awards.length}%` }}>
-              <div className="h-full rounded-full bg-gradient-to-r from-blue-900 to-blue-400 transition-all duration-500"
+              <div className="h-full rounded-full bg-gradient-to-r from-[#5B14F4] to-violet-400 transition-all duration-500"
                 style={{ width: `${(active / Math.max(1, awards.length - 1)) * 100}%` }} />
             </div>
 
@@ -78,7 +78,7 @@ export default function AwardsGallery() {
                     className="group flex w-full flex-col items-center gap-2">
                     <span className="flex size-11 items-center justify-center">
                       <span className={`rounded-full border-4 border-white transition-all dark:border-slate-900 ${
-                        i === active ? `${fx.pulse} size-7 bg-blue-500` : "size-5 bg-slate-300 group-hover:bg-blue-300"
+                        i === active ? `${fx.pulse} size-7 bg-[#5B14F4]` : "size-5 bg-slate-300 group-hover:bg-violet-300"
                       }`} />
                     </span>
                     <span className={`px-1 text-center text-xs sm:text-sm ${i === active ? "font-semibold" : "text-muted-foreground"}`}>
@@ -101,18 +101,18 @@ export default function AwardsGallery() {
           onTouchEnd={onTouchEnd}
           className="mt-12 grid items-center gap-10 lg:grid-cols-2">
           <div aria-live="polite" className={fx.rise}>
-            {item.date && <p className="font-semibold text-blue-700 dark:text-blue-300">{item.date}</p>}
+            {item.date && <p className="font-semibold text-[#5B14F4]">{item.date}</p>}
             <h3 className="mt-2 text-2xl font-bold sm:text-3xl">{item.title}</h3>
             {item.description && <p className="mt-4 leading-relaxed text-muted-foreground">{item.description}</p>}
             <button type="button" onClick={() => dialog.current.showModal()}
-              className="mt-6 inline-flex items-center gap-2 rounded-full bg-blue-900 px-6 py-3 text-sm font-semibold text-white transition hover:bg-blue-700">
+              className="mt-6 inline-flex items-center gap-2 rounded-full bg-[#5B14F4] px-6 py-3 text-sm font-semibold text-white transition hover:bg-[#4b0fd4]">
               <ZoomIn className="size-4" /> View certificate
             </button>
           </div>
 
           <div className={fx.fromRight}>
             <div onPointerMove={onPointerMove} onPointerLeave={onPointerLeave} className={fx.tilt}>
-              <div className={`${fx.frame} shadow-2xl shadow-blue-900/25`}>
+              <div className={`${fx.frame} shadow-2xl shadow-[#5B14F4]/20`}>
                 <button type="button" aria-label={`Enlarge ${item.title}`} onClick={() => dialog.current.showModal()}
                   className="relative block h-[22rem] w-full overflow-hidden rounded-[1.6rem] bg-slate-50 dark:bg-slate-800 sm:h-[30rem]">
                   <Image src={item.image} alt={item.title} fill sizes="(min-width:1024px) 45vw, 90vw" className="object-contain p-5" />
